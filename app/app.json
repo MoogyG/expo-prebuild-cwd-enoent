@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "app",
+    "slug": "app",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.example.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png"
+      }
+    }
+  }
+}
